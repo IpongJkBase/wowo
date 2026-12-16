@@ -118,7 +118,6 @@ revoke/rotasi dulu, baru bersihkan riwayat.
 
 ## 📌 Catatan
 
-- Repo ini rumah baru hasil kerja wowo, dipindahkan dari `Apaajagabut/wowo-work`.
 - Testnet = token uji, tidak ada dana asli yang dipertaruhkan di script testnet.
 - Dibuat cepat, dipakai beneran, dirapikan belakangan. 😄
 
